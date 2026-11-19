@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Executar Cafeteria",
+            "request": "launch",
+            "mainClass": "cafeteria.app.Main",
+            "console": "integratedTerminal"
+        }
+    ]
+}
