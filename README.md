@@ -10,6 +10,22 @@ Professor : José Raul de Brito Andrade
 
 Projeto acadêmico em Java que simula o atendimento de uma cafeteria pelo terminal. O preparo das bebidas usa o padrão **Template Method**, e o código segue os **5 princípios SOLID**.
 
+## Demonstração no terminal
+
+As capturas abaixo mostram trechos da mesma execução do programa: um café com açúcar e leite é adicionado por R$ 6,50, conferido no pedido e removido. Após a remoção, o total volta a R$ 0,00.
+
+### 1. Fazer um pedido
+
+![Terminal mostrando a seleção e o preparo de um café com complementos, com subtotal de R$ 6,50](docs/screenshots/01-pedido.png)
+
+### 2. Consultar o total
+
+![Terminal mostrando um café no pedido e o total de R$ 6,50](docs/screenshots/02-resumo.png)
+
+### 3. Remover um item
+
+![Terminal mostrando a remoção do café e o total atualizado de R$ 0,00](docs/screenshots/03-remocao.png)
+
 ---
 
 ## 1. Explicação do projeto
