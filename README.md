@@ -34,18 +34,15 @@ O cliente escolhe bebidas em um menu, decide se quer os complementos, informa a 
 
 ### Como executar
 
-Requer Java 17 ou superior e nenhuma biblioteca externa. Para que a configuração do VS Code seja aplicada, abra a pasta externa `Sistema_cafeteria_`, que contém `.vscode`. O código-fonte fica em `cafeteria/src`, e a saída da compilação em `cafeteria/out`.
+Requisitos: **JDK 17 ou superior** e **Maven 3.9+**. Abra o terminal na raiz do repositório clonado, onde estão `pom.xml` e `src/`. Os comandos funcionam no Windows, macOS e Linux.
 
-No terminal integrado do VS Code, a partir da pasta externa, compile e execute com PowerShell:
-
-```powershell
-$arquivos = Get-ChildItem -Path cafeteria/src -Recurse -Filter *.java | ForEach-Object { $_.FullName }
-New-Item -ItemType Directory -Force cafeteria/out
-javac -encoding UTF-8 -d cafeteria/out $arquivos
-java -cp cafeteria/out cafeteria.app.Main
+```bash
+mvn verify
+java -jar target/cafeteria-tradicao-1.0.0.jar
 ```
 
-O `-encoding UTF-8` evita acentos corrompidos quando o `javac` usa outra codificação padrão (comum no Windows com JDK anterior ao 18). As opções devem ser digitadas no terminal integrado, não no painel **Debug Console**. Se alterar as configurações do workspace, abra um terminal novo.
+O primeiro comando compila, executa os testes e gera o JAR. Para experimentar, escolha a opção **3** no menu para demonstrar o preparo das bebidas, ou **0** para sair. O aplicativo não usa dependências externas em execução; o JUnit é usado apenas nos testes. Para rodar só os testes: `mvn test`.
+
 ### Estrutura
 
 ```text
