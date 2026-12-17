@@ -10,6 +10,10 @@ Professor : José Raul de Brito Andrade
 
 Projeto acadêmico em Java que simula o atendimento de uma cafeteria pelo terminal. O preparo das bebidas usa o padrão **Template Method**, e o código segue os **5 princípios SOLID**.
 
+## Minha contribuição
+
+**Farid Hassan Zareh:** participei do desenvolvimento do código em Java e dos ajustes e melhorias no simulador. O projeto foi desenvolvido em dupla com Wallace Paiva Sobral.
+
 ## Demonstração no terminal
 
 As capturas abaixo mostram trechos da mesma execução do programa: um café com açúcar e leite é adicionado por R$ 6,50, conferido no pedido e removido. Após a remoção, o total volta a R$ 0,00.
